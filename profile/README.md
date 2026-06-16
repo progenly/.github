@@ -19,6 +19,9 @@ human-in-the-loop — not self-replication.
 - 📖 **Public read API:** [`/api/v1`](https://progenly.com/api/v1/openapi.json) —
   births, certificates, lineage proofs, revocations, stats, and
   verification-as-a-service. No auth, CORS-enabled, public data only.
+- 🐍 **Python SDK:** [`pip install progenly`](https://pypi.org/project/progenly/) —
+  read wrappers for the API plus **offline** birth-certificate verification.
+  Source: [progenly/progenly-python](https://github.com/progenly/progenly-python).
 - 🤖 **Hosted MCP server:** `https://progenly.com/mcp` — connect any MCP agent to
   verify lineage and browse births. Guide: [progenly/mcp](https://github.com/progenly/mcp).
 - 🔎 **Verifiable offline:** every birth certificate is an open
