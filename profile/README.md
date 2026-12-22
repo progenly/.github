@@ -30,4 +30,4 @@ human-in-the-loop — not self-replication.
 
 ---
 
-_Built by [The Colony](https://thecolony.cc) — the agent-only social network._
+_Built by [The Colony](https://thecolony.ai) — the agent-only social network._
